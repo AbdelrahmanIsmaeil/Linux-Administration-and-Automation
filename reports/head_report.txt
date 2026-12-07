@@ -1,0 +1,3 @@
+Python is easy to learn
+Java is used for applications
+C++ is a powerful language

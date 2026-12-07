@@ -1,0 +1,1 @@
+ 10  43 252 subdirectory1/sample.txt

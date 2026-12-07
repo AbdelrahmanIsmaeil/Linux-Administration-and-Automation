@@ -1,0 +1,9 @@
+      1 
+      2 C++ is a powerful language
+      1 C++ is used in game development
+      1 Java is easy to learn
+      1 Java is used for applications
+      1 Java supports object oriented programming
+      1 Python is easy to learn
+      1 Python is popular
+      1 Python supports data science

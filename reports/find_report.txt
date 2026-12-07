@@ -1,0 +1,15 @@
+./subdirectory1/sample.txt
+./subdirectory3/moved_file.txt
+./reports/wc_report.txt
+./reports/files_count_report.txt
+./reports/tail_report.txt
+./reports/grep_report.txt
+./reports/uniq_report.txt
+./reports/find_report.txt
+./reports/head_report.txt
+./reports/matching_lines_report.txt
+./reports/sort_report.txt
+./subdirectory1/sample.txt
+./subdirectory1/file1.txt
+./OS_Project_Automated/subdirectory3/moved_file.txt
+./OS_Project_Automated/subdirectory1/file1.txt

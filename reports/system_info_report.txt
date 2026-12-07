@@ -1,0 +1,49 @@
+========== SYSTEM INFORMATION REPORT ==========
+
+Current User:
+abdelrahman_ismaeil
+
+Current Date and Time:
+Mon Dec  7 15:44:09 EET 2026
+
+Hostname:
+LenoveLegion5pro
+
+Current Directory:
+/home/abdelrahman_ismaeil/OS_Project
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         220G  212G  8.5G  97% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.8G  953G   1% /
+none            3.9G  104K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.9G   1% /init
+none            3.9G  592K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             220G  212G  8.5G  97% /mnt/c
+D:\             635G  246G  390G  39% /mnt/d
+E:\              98G   61G   38G  62% /mnt/e
+tmpfs           781M   20K  780M   1% /run/user/1000
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       602Mi       7.0Gi       3.6Mi       232Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Running Processes:
+    PID TTY          TIME CMD
+   3322 pts/2    00:00:04 zsh
+   3327 pts/2    00:00:00 zsh
+   3357 pts/2    00:00:00 zsh
+   3359 pts/2    00:00:00 zsh
+   3360 pts/2    00:00:00 gitstatusd-linu
+  16963 pts/2    00:00:00 bash
+  16969 pts/2    00:00:00 ps
+
+========== END OF REPORT ==========
