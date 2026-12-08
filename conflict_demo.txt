@@ -1,1 +1,1 @@
-First commit in the conflict file 
+First commit in the conflict file - Second commit in the conflict file
